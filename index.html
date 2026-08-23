@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Structure Shapes Coordination: Organizational Design Principles in Multi-Agent Engineering Design</title>
+  <meta name="description" content="An empirical evaluation of all eight organizational structure and operational methodology combinations on a multidisciplinary aircraft design task using NASA's Aviary framework.">
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+</head>
+<body>
+
+<!-- Nav -->
+<nav class="navbar" role="navigation" aria-label="main navigation">
+  <div class="navbar-menu">
+    <div class="navbar-start" style="flex-grow: 1; justify-content: center;">
+      <a class="navbar-item" href="https://www.jessicaezemba.com">
+        <span class="icon"><i class="fas fa-home"></i></span>
+      </a>
+      <a class="navbar-item" href="./static/ssc_paper.pdf">Paper</a>
+      <a class="navbar-item" href="https://github.com/cmudrc/MAS-Aviary">Code</a>
+      <a class="navbar-item" href="https://www.jessicaezemba.com/oia/">Taxonomy (DCC&nbsp;2026)</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-2 publication-title">Structure Shapes Coordination</h1>
+          <p class="is-size-4 has-text-grey">An Empirical Evaluation of Organizational Design Principles in Multi-Agent Engineering Design</p>
+
+          <div class="is-size-5 publication-authors" style="margin-top:1rem;">
+            <span class="author-block"><a href="https://www.jessicaezemba.com">Jessica Ezemba</a>,</span>
+            <span class="author-block">Christopher McComb,</span>
+            <span class="author-block">Conrad Tucker</span>
+          </div>
+          <div class="is-size-6 affiliations">Carnegie Mellon University, Pittsburgh, PA</div>
+          <div class="is-size-6 venue">ASME IDETC/CIE 2026 &nbsp;&middot;&nbsp; Houston, TX &nbsp;&middot;&nbsp; Paper DETC2026-194645</div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <span class="link-block">
+                <a href="./static/ssc_paper.pdf" class="external-link button is-normal is-rounded">
+                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                  <span>Paper (PDF)</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://github.com/cmudrc/MAS-Aviary" class="external-link button is-normal is-rounded">
+                  <span class="icon"><i class="fab fa-github"></i></span>
+                  <span>Code</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://www.jessicaezemba.com/oia/" class="external-link button is-normal is-rounded">
+                  <span class="icon"><i class="fas fa-sitemap"></i></span>
+                  <span>Taxonomy Paper</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://www.jessicaezemba.com" class="external-link button is-normal is-rounded">
+                  <span class="icon"><i class="fas fa-user"></i></span>
+                  <span>Author</span>
+                </a>
+              </span>
+            </div>
+            <p class="is-size-7 has-text-grey" style="margin-top:0.85rem;">Accepted manuscript. Final version to appear in the Proceedings of the ASME 2026 IDETC/CIE, August 23&ndash;26, 2026, Houston, TX. Please cite the published version.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Teaser -->
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="has-text-centered">
+      <img src="./static/images/structures_methodologies.png" alt="The three organizational structures (Sequential, Orchestrated, Networked) and three operational methodologies (Iterative Feedback, Graph-Routed, Staged Pipeline) implemented in the framework" style="max-width: 100%; height: auto;">
+      <p class="figure-caption">Three organizational structures (top) and three operational methodologies (bottom), each independently configurable. Any structure pairs with any methodology, yielding eight valid combinations.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Abstract -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>Multi-agent systems (MAS) and organizational design (OD) research have developed largely in parallel: MAS demonstrates promising automated capabilities across complex engineering tasks, while OD offers empirically grounded findings on how structure shapes coordination in human teams. However, whether these bodies of knowledge meaningfully connect remains an open empirical question.</p>
+          <p>Recent work proposed a taxonomy linking three MAS organizational structures (Orchestrated, Networked, and Sequential) and three operational methodologies (Iterative Feedback, Graph-Routed, and Staged Pipeline) to OD theory, yielding eight valid combinations, but stopped short of empirical evaluation. This paper presents the first implementation and evaluation of all eight combinations on a multidisciplinary aircraft optimization case study using NASA's Aviary framework. All eight converged to fuel burn rates between 6,166 and 6,352 kg, reaching a lighter-wing design region distinct from the 7,001 kg gradient-based reference optimum. OD-grounded metrics revealed measurably distinct coordination regimes independent of fuel outcome: Sequential combinations showed pipeline viscosity costs that varied with methodology pairing; Orchestrated combinations maintained stable delegation costs regardless of methodology pairing; and Networked combinations showed low convergence scores across all pairings, suggesting agents did not build on each other's contributions despite shared blackboard access. This work represents an initial empirical step toward understanding where human organizational principles transfer to MAS and where agent systems may require fundamentally different structures.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Video. Drop the file in at static/ssc_video.mp4 and this section appears
+     automatically; until then it hides itself rather than showing an empty player. -->
+<section class="section" id="video-section" style="background-color:#fafafa; display:none;">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Video</h2>
+    <div class="has-text-centered mt-4">
+      <video id="paper-video" controls preload="metadata" style="max-width: 100%; border-radius: 10px; border: 1px solid #ededed;">
+        <source src="./static/ssc_video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+</section>
+<script>
+  (function () {
+    var v = document.getElementById('paper-video');
+    if (!v) return;
+    v.addEventListener('loadedmetadata', function () {
+      document.getElementById('video-section').style.display = '';
+    });
+    v.load();
+  })();
+</script>
+
+<!-- Background / prior taxonomy -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">From Taxonomy to Experiment</h2>
+    <p class="content has-text-centered has-text-grey">Prior work characterized thirty MAS frameworks for engineering design and reduced them to a 3&times;3 design space, but stopped short of implementation. This paper builds all eight valid cells and runs them on a shared task.</p>
+    <div class="has-text-centered mt-4">
+      <img src="./static/images/taxonomy_grid.png" alt="The 3x3 design space of organizational structure by operational methodology, populated with thirty surveyed multi-agent frameworks" style="max-width: 80%; height: auto; border-radius:10px; border:1px solid #ededed;">
+      <p class="figure-caption">The design space populated by thirty surveyed frameworks. Networked &plus; Staged-Pipeline is structurally redundant, leaving eight valid combinations.</p>
+    </div>
+  </div>
+</section>
+
+<!-- The framework -->
+<section class="section" style="background-color:#fafafa;">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">A Configuration-Driven Framework</h2>
+    <p class="content has-text-centered has-text-grey">Organizational structure and operational methodology are treated as independently configurable parameters, so all eight combinations share identical agent capabilities, tools, physics, and model. Organizational choice is the only independent variable.</p>
+
+    <div class="dim mt-5">
+      <div class="dim-label">Organizational Structure (coordination mechanism)</div>
+      <div class="cat-row">
+        <div class="cat"><h4>Sequential</h4><p>Fixed six-stage pipeline matching Aviary's disciplinary decomposition. Unidirectional handoffs; the MDO integrator may issue a CONTINUE verdict to loop back.</p></div>
+        <div class="cat"><h4>Orchestrated</h4><p>A single orchestrator creates specialist workers at runtime via CreateAgent and delegates via AssignTask. All information flows through the orchestrator.</p></div>
+        <div class="cat"><h4>Networked</h4><p>Three to six peer agents on a typed key-value blackboard, no central authority. Round-robin turns; peers may spawn additional specialists via SpawnPeer.</p></div>
+      </div>
+    </div>
+
+    <div class="dim">
+      <div class="dim-label">Operational Methodology (workflow control pattern)</div>
+      <div class="cat-row">
+        <div class="cat"><h4>Iterative Feedback</h4><p>Aspiration-driven retry loop. Unmet criteria inject error feedback and retry; a TF-IDF check blocks identical repeat attempts.</p></div>
+        <div class="cat"><h4>Graph-Routed</h4><p>Directed state machine with complexity classification setting resource budgets. Cycle detection escalates the budget when an agent is stuck.</p></div>
+        <div class="cat"><h4>Staged Pipeline</h4><p>Deterministic stage sequence with observational completion gates that record whether criteria were met for error-propagation tracking.</p></div>
+      </div>
+    </div>
+
+    <div class="attr-grid mt-5">
+      <div class="attr"><span class="n">BASE</span><div class="t">smolagents</div><div class="d">Lightweight ReAct tool-calling loop, minimal organizational assumptions of its own.</div></div>
+      <div class="attr"><span class="n">MODEL</span><div class="t">Qwen3-8B</div><div class="d">Half precision, thinking mode on, fixed seed 42, for full reproducibility.</div></div>
+      <div class="attr"><span class="n">TOOLS</span><div class="t">MCP Server</div><div class="d">Eight Aviary tools; a new case study needs only a new MCP server, not new coordination logic.</div></div>
+      <div class="attr"><span class="n">RUNS</span><div class="t">10 per combination</div><div class="d">Best-of-10 reported in the main paper; full distributions in the appendix.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Case study -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Case Study: Aircraft Design Optimization</h2>
+    <div class="content has-text-justified mt-3">
+      <p>Every combination receives an identical prompt: <em>design a single-aisle commercial aircraft for 1,500 nmi range, 162 passengers, cruise Mach 0.785, FL350; minimize fuel burn subject to fuel &le; 8,500 kg and GTOW &le; 72,000 kg.</em> Agents reach NASA's Aviary through a custom MCP server exposing eight tools and eight continuous design variables spanning wing geometry, fuselage dimensions, and engine scale factor.</p>
+      <p>The reference optimum is established by running Aviary's native SLSQP gradient optimizer directly on the same model, converging in 57.1 seconds over 200 iterations to <strong>7,000.65 kg</strong> fuel burn, 67,365.86 kg GTOW, and 7,466.35 kg wing mass.</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Subsystem</th><th>Variable</th><th>Lower</th><th>Upper</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Wing</td><td style="text-align:left;">Aspect Ratio</td><td>7.0</td><td>14.0</td></tr>
+          <tr><td></td><td style="text-align:left;">Area (m<sup>2</sup>)</td><td>100.0</td><td>160.0</td></tr>
+          <tr><td></td><td style="text-align:left;">Sweep (deg)</td><td>20.0</td><td>35.0</td></tr>
+          <tr><td></td><td style="text-align:left;">Taper Ratio</td><td>0.2</td><td>0.5</td></tr>
+          <tr><td>Fuselage</td><td style="text-align:left;">Length (m)</td><td>28.0</td><td>50.0</td></tr>
+          <tr><td></td><td style="text-align:left;">Max Height (m)</td><td>3.5</td><td>5.5</td></tr>
+          <tr><td></td><td style="text-align:left;">Max Width (m)</td><td>3.0</td><td>5.5</td></tr>
+          <tr><td>Engine</td><td style="text-align:left;">Scale Factor</td><td>0.8</td><td>1.5</td></tr>
+        </tbody>
+      </table>
+      <p class="table-note">Design variable bounds exposed to agents through the MCP interface, derived from Aviary's coupled aircraft-mission optimization example.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Results: engineering -->
+<section class="section" style="background-color:#fafafa;">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Engineering Results</h2>
+    <p class="content has-text-centered has-text-grey">All eight combinations converged below the gradient-based reference, reaching a lighter-wing design region rather than the reference optimum.</p>
+
+    <div class="has-text-centered mt-4">
+      <img src="./static/images/aircraft_results.png" alt="Wing planform outlines and 3D renders for all eight combinations grouped by organizational structure, compared against the SLSQP baseline" style="max-width: 100%; height: auto; border-radius:10px; border:1px solid #ededed;">
+      <p class="figure-caption">Top: wing planforms grouped by organizational structure, baseline SLSQP optimum in black. Bottom: the baseline alongside the most divergent outcome per structure.</p>
+    </div>
+
+    <div class="table-wrap mt-5">
+      <table>
+        <thead>
+          <tr>
+            <th>Combination</th>
+            <th>Fuel (kg) &darr;</th>
+            <th>vs Ref</th>
+            <th>GTOW (kg)</th>
+            <th>Wing Mass (kg)</th>
+            <th>Turns &darr;</th>
+            <th>Tokens &darr;</th>
+            <th>Duration (s) &darr;</th>
+            <th>Redundancy &darr;</th>
+            <th>Coord. Eff. &uarr;</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="best"><td>Sequential + Iterative Feedback</td><td>6,166.4</td><td>&minus;11.9%</td><td>53,084.6</td><td>4,726.9</td><td>10</td><td>604</td><td>794</td><td>0.00</td><td>0.60</td></tr>
+          <tr><td>Sequential + Staged Pipeline</td><td>6,218.9</td><td>&minus;11.2%</td><td>53,055.2</td><td>4,647.1</td><td>6</td><td>487</td><td>296</td><td>0.00</td><td>1.00</td></tr>
+          <tr><td>Sequential + Graph-Routed</td><td>6,169.5</td><td>&minus;11.9%</td><td>52,961.0</td><td>4,720.7</td><td>11</td><td>883</td><td>826</td><td>0.20</td><td>0.80</td></tr>
+          <tr><td>Orchestrated + Iterative Feedback</td><td>6,171.8</td><td>&minus;11.8%</td><td>53,094.7</td><td>4,727.4</td><td>7</td><td>218</td><td>245</td><td>0.17</td><td>0.83</td></tr>
+          <tr><td>Orchestrated + Staged Pipeline</td><td>6,297.9</td><td>&minus;10.0%</td><td>52,758.4</td><td>4,585.8</td><td>7</td><td>217</td><td>355</td><td>0.17</td><td>0.83</td></tr>
+          <tr><td>Orchestrated + Graph-Routed</td><td>6,310.3</td><td>&minus;9.9%</td><td>53,366.6</td><td>4,678.9</td><td>7</td><td>148</td><td>582</td><td>0.33</td><td>0.67</td></tr>
+          <tr><td>Networked + Iterative Feedback</td><td>6,352.2</td><td>&minus;9.3%</td><td>53,170.4</td><td>4,639.4</td><td>4</td><td>242</td><td>481</td><td>0.33</td><td>0.67</td></tr>
+          <tr><td>Networked + Graph-Routed</td><td>6,219.9</td><td>&minus;11.2%</td><td>53,057.0</td><td>4,647.2</td><td>6</td><td>218</td><td>502</td><td>0.00</td><td>1.00</td></tr>
+          <tr class="ref"><td>Reference (SLSQP)</td><td>7,000.65</td><td>&mdash;</td><td>67,365.86</td><td>7,466.35</td><td>&mdash;</td><td>&mdash;</td><td>57.1</td><td>&mdash;</td><td>&mdash;</td></tr>
+        </tbody>
+      </table>
+      <p class="table-note">Best-of-10 runs. GTOW and wing mass deviations reflect the lighter-wing design region agents converged to, not a performance improvement. Reserve fuel was constant at 1,360.78 kg across all runs.</p>
+    </div>
+
+    <div class="has-text-centered mt-5">
+      <img src="./static/images/fuel_savings.png" alt="Bar chart of fuel savings relative to the gradient-based optimum for all eight combinations, grouped by organizational structure" style="max-width: 72%; height: auto; border-radius:10px; border:1px solid #ededed;">
+      <p class="figure-caption">Fuel savings relative to the 7,001 kg gradient-based optimum, grouped by organizational structure.</p>
+    </div>
+  </div>
+</section>
+
+<!-- OD metrics -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">OD-Grounded Metrics</h2>
+    <p class="content has-text-centered has-text-grey">Beyond standard coordination metrics, each structure and methodology is instrumented with a measure operationalizing the organizational mechanism it inherently invokes, computed post-hoc from append-only execution traces.</p>
+
+    <div class="has-text-centered mt-4">
+      <img src="./static/images/od_metrics_diagram.png" alt="Diagram of the OD-grounded coordination diagnostics, three for organizational structure and three for operational methodology" style="max-width: 78%; height: auto; border-radius:10px; border:1px solid #ededed;">
+    </div>
+
+    <div class="mech-row mt-5">
+      <div class="mech">
+        <h4>Sequential</h4>
+        <div class="mech-metric">Propagation time &middot; viscosity</div>
+        <p>Viscosity is not a fixed property of the structure: propagation time ranged from 255.8 s under Staged Pipeline to 816.1 s under Graph-Routed, with the aerodynamics analyst the bottleneck in all three combinations.</p>
+      </div>
+      <div class="mech">
+        <h4>Orchestrated</h4>
+        <div class="mech-metric">Cost per agent &middot; span of control</div>
+        <p>Cost per agent held between 5.73 and 7.15 s and orchestrator overhead ratio was 0.286 across all three pairings, consistent with delegation cost scaling with the number of direct reports rather than task complexity.</p>
+      </div>
+      <div class="mech">
+        <h4>Networked</h4>
+        <div class="mech-metric">Convergence score &middot; common ground</div>
+        <p>Both pairings fell far below the 0.6 consensus threshold (0.277 and 0.092), classifying as incoherent teams: peers did not build shared understanding through the blackboard despite having access to it.</p>
+      </div>
+    </div>
+
+    <div class="columns is-centered mt-5">
+      <div class="column has-text-centered">
+        <img src="./static/images/os_metrics.png" alt="Organizational structure OD metrics: propagation time, cost per agent, and convergence score" style="max-width: 100%; height: auto; border-radius:10px; border:1px solid #ededed;">
+        <p class="figure-caption">Structure-specific metrics.</p>
+      </div>
+      <div class="column has-text-centered">
+        <img src="./static/images/om_metrics.png" alt="Methodology-grounded OD metrics: routing accuracy, ambidexterity score, and completion rate" style="max-width: 100%; height: auto; border-radius:10px; border:1px solid #ededed;">
+        <p class="figure-caption">Methodology-specific metrics.</p>
+      </div>
+    </div>
+
+    <div class="table-wrap mt-5">
+      <table>
+        <thead>
+          <tr>
+            <th>Combination</th>
+            <th>Propagation Time (s) &darr;<br><span style="font-weight:400;font-size:0.8em;">Viscosity</span></th>
+            <th>Cost per Agent (s) &darr;<br><span style="font-weight:400;font-size:0.8em;">Span of Control</span></th>
+            <th>Convergence Score<br><span style="font-weight:400;font-size:0.8em;">Common Ground</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Sequential + Iterative Feedback</td><td>724.0</td><td>&mdash;</td><td>&mdash;</td></tr>
+          <tr><td>Sequential + Staged Pipeline</td><td>255.8</td><td>&mdash;</td><td>&mdash;</td></tr>
+          <tr><td>Sequential + Graph-Routed</td><td>816.1</td><td>&mdash;</td><td>&mdash;</td></tr>
+          <tr><td>Orchestrated + Iterative Feedback</td><td>&mdash;</td><td>5.96</td><td>&mdash;</td></tr>
+          <tr><td>Orchestrated + Staged Pipeline</td><td>&mdash;</td><td>5.73</td><td>&mdash;</td></tr>
+          <tr><td>Orchestrated + Graph-Routed</td><td>&mdash;</td><td>7.15</td><td>&mdash;</td></tr>
+          <tr><td>Networked + Iterative Feedback</td><td>&mdash;</td><td>&mdash;</td><td>0.277</td></tr>
+          <tr><td>Networked + Graph-Routed</td><td>&mdash;</td><td>&mdash;</td><td>0.092</td></tr>
+        </tbody>
+      </table>
+      <p class="table-note">Convergence score has no preferred direction: low scores indicate insufficient shared understanding, high scores indicate joint myopia.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Timelines -->
+<section class="section" style="background-color:#fafafa;">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Coordination Signatures</h2>
+    <p class="content has-text-centered has-text-grey">Each bar is a single tool call, colored by the agent that issued it, plotted against wall-clock time. Structures produce visibly distinct execution patterns.</p>
+    <div class="has-text-centered mt-4">
+      <img src="./static/images/tool_call_timelines.png" alt="Tool call timelines for all eight combinations, organized by organizational structure in rows and operational methodology in columns" style="max-width: 100%; height: auto; border-radius:10px; border:1px solid #ededed;">
+      <p class="figure-caption">Tool call timelines for all eight combinations. Networked &plus; Staged Pipeline is absent: it is structurally excluded from the taxonomy.</p>
+    </div>
+    <div class="content has-text-justified mt-4">
+      <ul>
+        <li><strong>Sequential</strong> shows strict left-to-right progression with no agent overlap; Iterative Feedback and Graph-Routed both show extended tails from retry and re-entry activity.</li>
+        <li><strong>Orchestrated</strong> shows an early cluster of orchestrator calls followed by sequential worker activity.</li>
+        <li><strong>Networked</strong> is the most varied, with Iterative Feedback showing overlapping agent activity and interleaved blackboard interactions.</li>
+        <li>Graph-Routed uses the fewest tokens under every structure, yet its wall-clock duration varies by more than 3&times; depending on which structure it is embedded in.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Key findings -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Key Findings</h2>
+    <div class="stats mt-4">
+      <div class="stat"><div class="v">8</div><div class="l">Combinations implemented</div></div>
+      <div class="stat"><div class="v">8 / 8</div><div class="l">Below the reference optimum</div></div>
+      <div class="stat"><div class="v">6,166</div><div class="l">Best fuel burn (kg)</div></div>
+      <div class="stat"><div class="v">3.2&times;</div><div class="l">Spread in propagation time</div></div>
+      <div class="stat"><div class="v">&lt; 0.3</div><div class="l">Networked convergence, both pairings</div></div>
+    </div>
+    <div class="content has-text-justified mt-5">
+      <ul>
+        <li>Coordination regime is separable from engineering outcome. All eight combinations landed in a narrow 6,166&ndash;6,352 kg band, yet their OD metrics differ by multiples, so structure shapes coordination as a primary effect rather than a byproduct of task difficulty.</li>
+        <li>The same methodology behaves differently in different structures. Graph-Routed was the most token-efficient combination under Orchestrated (148 tokens), produced the cleanest traversal under Networked, and the highest overhead and longest propagation time under Sequential (816.1 s) &mdash; yet that last pairing achieved the lowest fuel burn of any combination.</li>
+        <li>Agents consistently explored a lighter-wing region, pushing aspect ratio to 12.0&ndash;14.0 and wing area to 140&ndash;160 m<sup>2</sup> against the baseline's 11.22 and 127.3 m<sup>2</sup>, across all three structures.</li>
+        <li>Sequential achieved perfect stage independence (1.0) and zero tool restriction violations, but the same modularity that contains failures also blocks backward revision of early parameter choices.</li>
+        <li>Blackboard access did not produce common ground. Networked convergence scores stayed below 0.3 regardless of methodology, with duplicate work rates as high as 0.50.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Contributions -->
+<section class="section" style="background-color:#fafafa;">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Contributions</h2>
+    <div class="content has-text-justified mt-3">
+      <ul>
+        <li>The first empirical implementation and evaluation of all eight taxonomy combinations on a shared engineering design task, with structure and methodology as configurable parameters rather than bespoke systems.</li>
+        <li>Evidence that organizational structure and methodology choice produce measurably distinct coordination regimes independent of engineering outcome.</li>
+        <li>A set of OD-grounded metrics &mdash; span of control, common ground, viscosity, and error propagation &mdash; computed directly from agent execution traces, connecting observed coordination behavior back to organizational theory.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- BibTeX -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3">BibTeX</h2>
+    <div class="bibtex-box">
+<pre>@inproceedings{ezemba2026structure,
+  title     = {Structure Shapes Coordination: An Empirical Evaluation of
+               Organizational Design Principles in Multi-Agent
+               Engineering Design},
+  author    = {Ezemba, Jessica and McComb, Christopher and Tucker, Conrad},
+  booktitle = {ASME International Design Engineering Technical Conferences
+               and Computers and Information in Engineering Conference
+               (IDETC-CIE)},
+  year      = {2026},
+  note      = {Accepted}
+}</pre>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container is-max-desktop">
+    <div class="content has-text-centered">
+      <p style="font-size: 0.9rem; color: #4a4a4a;">Carnegie Mellon University, Pittsburgh, PA</p>
+      <p style="font-size: 0.85rem; color: #7a7a7a; margin-top: 0.5rem;">
+        The authors gratefully acknowledge support from The Boeing Company. The views expressed here are those of the authors and do not necessarily reflect the views of The Boeing Company.
+      </p>
+      <p style="font-size: 0.85rem; color: #7a7a7a; margin-top: 0.75rem;">
+        This website is licensed under a
+        <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+        It borrows the layout of the <a href="https://nerfies.github.io">Nerfies</a> project page.
+      </p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
