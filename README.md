@@ -1,8 +1,8 @@
-# Structure Shapes Coordination — project page
+# Structure Shapes Coordination: project page
 
 Project page for *Structure Shapes Coordination: An Empirical Evaluation of
 Organizational Design Principles in Multi-Agent Engineering Design*
-(Ezemba, McComb, Tucker — ASME IDETC/CIE 2026, Paper DETC2026-194645).
+(Ezemba, McComb, Tucker, ASME IDETC/CIE 2026, Paper DETC2026-194645).
 
 Deployed via GitHub Pages at <https://www.jessicaezemba.com/structure-shapes-coordination/>.
 
@@ -19,7 +19,7 @@ static/ssc_video.mp4           optional; the Video section hides itself when abs
 
 ## Regenerating the watermarked PDF
 
-The PDF carries the same accepted-manuscript watermark as the `/oia/` page —
+The PDF carries the same accepted-manuscript watermark as the `/oia/` page:
 tiled "ACCEPTED MANUSCRIPT" in Helvetica-Bold 18pt at 10% opacity, rotated 45°
 on a 250 × 88 lattice, plus a 7pt footer line.
 

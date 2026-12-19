@@ -240,7 +240,7 @@
           <tr><td>Orchestrated + Graph-Routed</td><td>6,310.3</td><td>&minus;9.9%</td><td>53,366.6</td><td>4,678.9</td><td>7</td><td>148</td><td>582</td><td>0.33</td><td>0.67</td></tr>
           <tr><td>Networked + Iterative Feedback</td><td>6,352.2</td><td>&minus;9.3%</td><td>53,170.4</td><td>4,639.4</td><td>4</td><td>242</td><td>481</td><td>0.33</td><td>0.67</td></tr>
           <tr><td>Networked + Graph-Routed</td><td>6,219.9</td><td>&minus;11.2%</td><td>53,057.0</td><td>4,647.2</td><td>6</td><td>218</td><td>502</td><td>0.00</td><td>1.00</td></tr>
-          <tr class="ref"><td>Reference (SLSQP)</td><td>7,000.65</td><td>&mdash;</td><td>67,365.86</td><td>7,466.35</td><td>&mdash;</td><td>&mdash;</td><td>57.1</td><td>&mdash;</td><td>&mdash;</td></tr>
+          <tr class="ref"><td>Reference (SLSQP)</td><td>7,000.65</td><td>n/a</td><td>67,365.86</td><td>7,466.35</td><td>n/a</td><td>n/a</td><td>57.1</td><td>n/a</td><td>n/a</td></tr>
         </tbody>
       </table>
       <p class="table-note">Best-of-10 runs. GTOW and wing mass deviations reflect the lighter-wing design region agents converged to, not a performance improvement. Reserve fuel was constant at 1,360.78 kg across all runs.</p>
@@ -303,14 +303,14 @@
           </tr>
         </thead>
         <tbody>
-          <tr><td>Sequential + Iterative Feedback</td><td>724.0</td><td>&mdash;</td><td>&mdash;</td></tr>
-          <tr><td>Sequential + Staged Pipeline</td><td>255.8</td><td>&mdash;</td><td>&mdash;</td></tr>
-          <tr><td>Sequential + Graph-Routed</td><td>816.1</td><td>&mdash;</td><td>&mdash;</td></tr>
-          <tr><td>Orchestrated + Iterative Feedback</td><td>&mdash;</td><td>5.96</td><td>&mdash;</td></tr>
-          <tr><td>Orchestrated + Staged Pipeline</td><td>&mdash;</td><td>5.73</td><td>&mdash;</td></tr>
-          <tr><td>Orchestrated + Graph-Routed</td><td>&mdash;</td><td>7.15</td><td>&mdash;</td></tr>
-          <tr><td>Networked + Iterative Feedback</td><td>&mdash;</td><td>&mdash;</td><td>0.277</td></tr>
-          <tr><td>Networked + Graph-Routed</td><td>&mdash;</td><td>&mdash;</td><td>0.092</td></tr>
+          <tr><td>Sequential + Iterative Feedback</td><td>724.0</td><td>n/a</td><td>n/a</td></tr>
+          <tr><td>Sequential + Staged Pipeline</td><td>255.8</td><td>n/a</td><td>n/a</td></tr>
+          <tr><td>Sequential + Graph-Routed</td><td>816.1</td><td>n/a</td><td>n/a</td></tr>
+          <tr><td>Orchestrated + Iterative Feedback</td><td>n/a</td><td>5.96</td><td>n/a</td></tr>
+          <tr><td>Orchestrated + Staged Pipeline</td><td>n/a</td><td>5.73</td><td>n/a</td></tr>
+          <tr><td>Orchestrated + Graph-Routed</td><td>n/a</td><td>7.15</td><td>n/a</td></tr>
+          <tr><td>Networked + Iterative Feedback</td><td>n/a</td><td>n/a</td><td>0.277</td></tr>
+          <tr><td>Networked + Graph-Routed</td><td>n/a</td><td>n/a</td><td>0.092</td></tr>
         </tbody>
       </table>
       <p class="table-note">Convergence score has no preferred direction: low scores indicate insufficient shared understanding, high scores indicate joint myopia.</p>
@@ -352,7 +352,7 @@
     <div class="content has-text-justified mt-5">
       <ul>
         <li>Coordination regime is separable from engineering outcome. All eight combinations landed in a narrow 6,166&ndash;6,352 kg band, yet their OD metrics differ by multiples, so structure shapes coordination as a primary effect rather than a byproduct of task difficulty.</li>
-        <li>The same methodology behaves differently in different structures. Graph-Routed was the most token-efficient combination under Orchestrated (148 tokens), produced the cleanest traversal under Networked, and the highest overhead and longest propagation time under Sequential (816.1 s) &mdash; yet that last pairing achieved the lowest fuel burn of any combination.</li>
+        <li>The same methodology behaves differently in different structures. Graph-Routed was the most token-efficient combination under Orchestrated (148 tokens), produced the cleanest traversal under Networked, and the highest overhead and longest propagation time under Sequential (816.1 s), yet that last pairing achieved the lowest fuel burn of any combination.</li>
         <li>Agents consistently explored a lighter-wing region, pushing aspect ratio to 12.0&ndash;14.0 and wing area to 140&ndash;160 m<sup>2</sup> against the baseline's 11.22 and 127.3 m<sup>2</sup>, across all three structures.</li>
         <li>Sequential achieved perfect stage independence (1.0) and zero tool restriction violations, but the same modularity that contains failures also blocks backward revision of early parameter choices.</li>
         <li>Blackboard access did not produce common ground. Networked convergence scores stayed below 0.3 regardless of methodology, with duplicate work rates as high as 0.50.</li>
@@ -369,7 +369,7 @@
       <ul>
         <li>The first empirical implementation and evaluation of all eight taxonomy combinations on a shared engineering design task, with structure and methodology as configurable parameters rather than bespoke systems.</li>
         <li>Evidence that organizational structure and methodology choice produce measurably distinct coordination regimes independent of engineering outcome.</li>
-        <li>A set of OD-grounded metrics &mdash; span of control, common ground, viscosity, and error propagation &mdash; computed directly from agent execution traces, connecting observed coordination behavior back to organizational theory.</li>
+        <li>A set of OD-grounded metrics (span of control, common ground, viscosity, and error propagation) computed directly from agent execution traces, connecting observed coordination behavior back to organizational theory.</li>
       </ul>
     </div>
   </div>
